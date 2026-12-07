@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recorded_on": "2026-12-07",
-  "refreshed_at": "2026-12-07T05:05:53.067Z",
+  "refreshed_at": "2026-12-07T05:16:56.661Z",
   "source_url": "https://www.westjet.com/en-ca",
   "source_method": "WestJet rendered departure and return calendar text collected with browser",
   "currency": "CAD",
