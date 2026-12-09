@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "recorded_on": "2026-12-08",
-  "refreshed_at": "2026-12-08T05:01:20.117Z",
+  "recorded_on": "2026-12-09",
+  "refreshed_at": "2026-12-09T04:59:48.536Z",
   "source_url": "https://www.westjet.com/en-ca",
   "source_method": "WestJet rendered departure and return calendar text collected with browser",
   "currency": "CAD",
@@ -17,15 +17,15 @@
     "Round-trip comparison sums outbound and return calendar prices.",
     "Null means no price displayed; it does not establish flight unavailability.",
     "Fares are a saved snapshot, subject to change; baggage and fare class not captured.",
-    "Scanned all available months through November 2027 without a discount code; return calendar selected outbound December 8, 2026. Date range includes displayed no-price cells; booking_horizon_end records the last displayed fare."
+    "Scanned all available months through November 2027 without a discount code; return calendar selected outbound December 9, 2026. Date range includes displayed no-price cells; booking_horizon_end records the last displayed fare."
   ],
   "date_range": {
-    "from": "2026-12-08",
+    "from": "2026-12-09",
     "through": "2027-11-30"
   },
-  "booking_horizon_end": "2027-11-03",
+  "booking_horizon_end": "2027-11-04",
   "calendar_scan_complete": true,
-  "calendar_end_evidence": "Next Month disabled with October and November 2027 displayed; last displayed fare 2027-11-03. Exact advance-booking cutoff is not exposed.",
+  "calendar_end_evidence": "Next Month disabled with October and November 2027 displayed; last displayed fare 2027-11-04. Exact advance-booking cutoff is not exposed.",
   "direction": "return",
   "route": {
     "origin_country": "Costa Rica",
@@ -33,467 +33,460 @@
     "destination_city": "Toronto",
     "destination_airport": "YYZ"
   },
-  "selected_outbound_date": "2026-12-08",
+  "selected_outbound_date": "2026-12-09",
   "observations": [
     {
-      "return_date": "2026-12-08",
-      "price": 483,
-      "price_display": "$483",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
       "return_date": "2026-12-09",
-      "price": 258,
-      "price_display": "$258",
+      "price": 268,
+      "price_display": "$268",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-10",
-      "price": 249,
-      "price_display": "$249",
+      "price": 268,
+      "price_display": "$268",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-11",
-      "price": 239,
-      "price_display": "$239",
+      "price": 248,
+      "price_display": "$248",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-12",
-      "price": 258,
-      "price_display": "$258",
+      "price": 446,
+      "price_display": "$446",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-13",
+      "price": 268,
+      "price_display": "$268",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2026-12-14",
+      "price": 446,
+      "price_display": "$446",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2026-12-15",
+      "price": 565,
+      "price_display": "$565",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2026-12-16",
+      "price": 446,
+      "price_display": "$446",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2026-12-17",
       "price": 258,
       "price_display": "$258",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
-      "return_date": "2026-12-14",
-      "price": 436,
-      "price_display": "$436",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2026-12-15",
-      "price": 555,
-      "price_display": "$555",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2026-12-16",
-      "price": 436,
-      "price_display": "$436",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2026-12-17",
-      "price": 436,
-      "price_display": "$436",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
       "return_date": "2026-12-18",
-      "price": 358,
-      "price_display": "$358",
+      "price": 368,
+      "price_display": "$368",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-19",
-      "price": 349,
-      "price_display": "$349",
+      "price": 358,
+      "price_display": "$358",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-20",
-      "price": 344,
-      "price_display": "$344",
+      "price": 353,
+      "price_display": "$353",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-21",
-      "price": 354,
-      "price_display": "$354",
+      "price": 363,
+      "price_display": "$363",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-22",
-      "price": 349,
-      "price_display": "$349",
+      "price": 358,
+      "price_display": "$358",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-23",
-      "price": 358,
-      "price_display": "$358",
+      "price": 368,
+      "price_display": "$368",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-24",
-      "price": 358,
-      "price_display": "$358",
+      "price": 368,
+      "price_display": "$368",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-25",
-      "price": 344,
-      "price_display": "$344",
+      "price": 353,
+      "price_display": "$353",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-26",
-      "price": 349,
-      "price_display": "$349",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2026-12-27",
       "price": 358,
       "price_display": "$358",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
+      "return_date": "2026-12-27",
+      "price": 368,
+      "price_display": "$368",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
       "return_date": "2026-12-28",
-      "price": 826,
-      "price_display": "$826",
+      "price": 807,
+      "price_display": "$807",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-29",
-      "price": 576,
-      "price_display": "$576",
+      "price": 601,
+      "price_display": "$601",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-30",
-      "price": 775,
-      "price_display": "$775",
+      "price": 784,
+      "price_display": "$784",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2026-12-31",
-      "price": 1036,
-      "price_display": "$1036",
+      "price": 1045,
+      "price_display": "$1045",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-01",
-      "price": 627,
-      "price_display": "$627",
+      "price": 805,
+      "price_display": "$805",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-02",
-      "price": 1361,
-      "price_display": "$1361",
+      "price": 1371,
+      "price_display": "$1371",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-03",
+      "price": 1041,
+      "price_display": "$1041",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-04",
+      "price": 805,
+      "price_display": "$805",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-05",
+      "price": 755,
+      "price_display": "$755",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-06",
+      "price": 837,
+      "price_display": "$837",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-07",
+      "price": 537,
+      "price_display": "$537",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-08",
       "price": 1031,
       "price_display": "$1031",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
-      "return_date": "2027-01-04",
-      "price": 795,
-      "price_display": "$795",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-05",
-      "price": 745,
-      "price_display": "$745",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-06",
-      "price": 827,
-      "price_display": "$827",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-07",
-      "price": 527,
-      "price_display": "$527",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-08",
-      "price": 1021,
-      "price_display": "$1021",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
       "return_date": "2027-01-09",
-      "price": 1026,
-      "price_display": "$1026",
+      "price": 1001,
+      "price_display": "$1001",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-10",
-      "price": 770,
-      "price_display": "$770",
+      "price": 780,
+      "price_display": "$780",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-11",
-      "price": 1026,
-      "price_display": "$1026",
+      "price": 837,
+      "price_display": "$837",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-12",
-      "price": 1081,
-      "price_display": "$1081",
+      "price": 1091,
+      "price_display": "$1091",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-13",
-      "price": 705,
-      "price_display": "$705",
+      "price": 837,
+      "price_display": "$837",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-14",
-      "price": 349,
-      "price_display": "$349",
+      "price": 359,
+      "price_display": "$359",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-15",
-      "price": 777,
-      "price_display": "$777",
+      "price": 562,
+      "price_display": "$562",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-16",
-      "price": 542,
-      "price_display": "$542",
+      "price": 552,
+      "price_display": "$552",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-17",
-      "price": 542,
-      "price_display": "$542",
+      "price": 552,
+      "price_display": "$552",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-18",
-      "price": 349,
-      "price_display": "$349",
+      "price": 359,
+      "price_display": "$359",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-19",
-      "price": 508,
-      "price_display": "$508",
+      "price": 518,
+      "price_display": "$518",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-20",
-      "price": 402,
-      "price_display": "$402",
+      "price": 412,
+      "price_display": "$412",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-21",
-      "price": 349,
-      "price_display": "$349",
+      "price": 359,
+      "price_display": "$359",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-22",
-      "price": 508,
-      "price_display": "$508",
+      "price": 359,
+      "price_display": "$359",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-23",
-      "price": 675,
-      "price_display": "$675",
+      "price": 650,
+      "price_display": "$650",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-24",
-      "price": 745,
-      "price_display": "$745",
+      "price": 755,
+      "price_display": "$755",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-25",
-      "price": 402,
-      "price_display": "$402",
+      "price": 412,
+      "price_display": "$412",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-26",
-      "price": 2194,
-      "price_display": "$2194",
+      "price": 1236,
+      "price_display": "$1236",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-01-27",
-      "price": 349,
-      "price_display": "$349",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-28",
-      "price": 349,
-      "price_display": "$349",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-29",
-      "price": 705,
-      "price_display": "$705",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-30",
-      "price": 760,
-      "price_display": "$760",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-01-31",
-      "price": 432,
-      "price_display": "$432",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-02-01",
-      "price": 211,
-      "price_display": "$211",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-02-02",
-      "price": 1647,
-      "price_display": "$1647",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-02-03",
       "price": 374,
       "price_display": "$374",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
+      "return_date": "2027-01-28",
+      "price": 359,
+      "price_display": "$359",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-29",
+      "price": 715,
+      "price_display": "$715",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-30",
+      "price": 770,
+      "price_display": "$770",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-01-31",
+      "price": 437,
+      "price_display": "$437",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-02-01",
+      "price": 631,
+      "price_display": "$631",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-02-02",
+      "price": 910,
+      "price_display": "$910",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-02-03",
+      "price": 437,
+      "price_display": "$437",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
       "return_date": "2027-02-04",
-      "price": 402,
-      "price_display": "$402",
+      "price": 412,
+      "price_display": "$412",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-05",
-      "price": 402,
-      "price_display": "$402",
+      "price": 412,
+      "price_display": "$412",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-06",
-      "price": 745,
-      "price_display": "$745",
+      "price": 755,
+      "price_display": "$755",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-07",
-      "price": 402,
-      "price_display": "$402",
+      "price": 412,
+      "price_display": "$412",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-08",
-      "price": 556,
-      "price_display": "$556",
+      "price": 566,
+      "price_display": "$566",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-09",
-      "price": 1813,
-      "price_display": "$1813",
+      "price": 1823,
+      "price_display": "$1823",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-10",
-      "price": 1326,
-      "price_display": "$1326",
+      "price": 1336,
+      "price_display": "$1336",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-11",
-      "price": 527,
-      "price_display": "$527",
+      "price": 537,
+      "price_display": "$537",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -506,281 +499,281 @@
     },
     {
       "return_date": "2027-02-13",
-      "price": 775,
-      "price_display": "$775",
+      "price": 780,
+      "price_display": "$780",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-14",
-      "price": 760,
-      "price_display": "$760",
+      "price": 770,
+      "price_display": "$770",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-15",
-      "price": 775,
-      "price_display": "$775",
+      "price": 785,
+      "price_display": "$785",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-16",
-      "price": 1326,
-      "price_display": "$1326",
+      "price": 1823,
+      "price_display": "$1823",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-17",
-      "price": 1086,
-      "price_display": "$1086",
+      "price": 1096,
+      "price_display": "$1096",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-18",
-      "price": 705,
-      "price_display": "$705",
+      "price": 1106,
+      "price_display": "$1106",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-19",
-      "price": 592,
-      "price_display": "$592",
+      "price": 602,
+      "price_display": "$602",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-20",
-      "price": 1009,
-      "price_display": "$1009",
+      "price": 1019,
+      "price_display": "$1019",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-21",
-      "price": 961,
-      "price_display": "$961",
+      "price": 971,
+      "price_display": "$971",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-22",
-      "price": 696,
-      "price_display": "$696",
+      "price": 706,
+      "price_display": "$706",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-23",
-      "price": 1863,
-      "price_display": "$1863",
+      "price": 2254,
+      "price_display": "$2254",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-24",
-      "price": 671,
-      "price_display": "$671",
+      "price": 933,
+      "price_display": "$933",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-25",
-      "price": 592,
-      "price_display": "$592",
+      "price": 602,
+      "price_display": "$602",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-02-26",
-      "price": 810,
-      "price_display": "$810",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-02-27",
-      "price": 718,
-      "price_display": "$718",
-      "status": "price_shown",
-      "source_url": "https://www.westjet.com/en-ca"
-    },
-    {
-      "return_date": "2027-02-28",
       "price": 820,
       "price_display": "$820",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
+      "return_date": "2027-02-27",
+      "price": 728,
+      "price_display": "$728",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
+      "return_date": "2027-02-28",
+      "price": 830,
+      "price_display": "$830",
+      "status": "price_shown",
+      "source_url": "https://www.westjet.com/en-ca"
+    },
+    {
       "return_date": "2027-03-01",
-      "price": 775,
-      "price_display": "$775",
+      "price": 785,
+      "price_display": "$785",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-02",
-      "price": 1647,
-      "price_display": "$1647",
+      "price": 1657,
+      "price_display": "$1657",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-03",
-      "price": 775,
-      "price_display": "$775",
+      "price": 785,
+      "price_display": "$785",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-04",
-      "price": 621,
-      "price_display": "$621",
+      "price": 631,
+      "price_display": "$631",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-05",
-      "price": 557,
-      "price_display": "$557",
+      "price": 567,
+      "price_display": "$567",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-06",
-      "price": 775,
-      "price_display": "$775",
+      "price": 956,
+      "price_display": "$956",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-07",
-      "price": 931,
-      "price_display": "$931",
+      "price": 941,
+      "price_display": "$941",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-08",
-      "price": 760,
-      "price_display": "$760",
+      "price": 780,
+      "price_display": "$780",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-09",
-      "price": 1051,
-      "price_display": "$1051",
+      "price": 837,
+      "price_display": "$837",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-10",
-      "price": 542,
-      "price_display": "$542",
+      "price": 537,
+      "price_display": "$537",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-11",
-      "price": 745,
-      "price_display": "$745",
+      "price": 755,
+      "price_display": "$755",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-12",
-      "price": 527,
-      "price_display": "$527",
+      "price": 537,
+      "price_display": "$537",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-13",
-      "price": 542,
-      "price_display": "$542",
+      "price": 537,
+      "price_display": "$537",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-14",
-      "price": 745,
-      "price_display": "$745",
+      "price": 537,
+      "price_display": "$537",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-15",
-      "price": 527,
-      "price_display": "$527",
+      "price": 537,
+      "price_display": "$537",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-16",
-      "price": 705,
-      "price_display": "$705",
+      "price": 715,
+      "price_display": "$715",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-17",
-      "price": 552,
-      "price_display": "$552",
+      "price": 567,
+      "price_display": "$567",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-18",
-      "price": 621,
-      "price_display": "$621",
+      "price": 631,
+      "price_display": "$631",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-19",
-      "price": 795,
-      "price_display": "$795",
+      "price": 946,
+      "price_display": "$946",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-20",
-      "price": 1222,
-      "price_display": "$1222",
+      "price": 1232,
+      "price_display": "$1232",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-21",
-      "price": 1111,
-      "price_display": "$1111",
+      "price": 1121,
+      "price_display": "$1121",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-22",
-      "price": 827,
-      "price_display": "$827",
+      "price": 765,
+      "price_display": "$765",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-23",
-      "price": 1116,
-      "price_display": "$1116",
+      "price": 765,
+      "price_display": "$765",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-24",
-      "price": 557,
-      "price_display": "$557",
+      "price": 567,
+      "price_display": "$567",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -793,57 +786,57 @@
     },
     {
       "return_date": "2027-03-26",
-      "price": 810,
-      "price_display": "$810",
+      "price": 820,
+      "price_display": "$820",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-27",
-      "price": 877,
-      "price_display": "$877",
+      "price": 887,
+      "price_display": "$887",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-28",
-      "price": 577,
-      "price_display": "$577",
+      "price": 587,
+      "price_display": "$587",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-29",
-      "price": 755,
-      "price_display": "$755",
+      "price": 765,
+      "price_display": "$765",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-30",
-      "price": 1697,
-      "price_display": "$1697",
+      "price": 1887,
+      "price_display": "$1887",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-03-31",
-      "price": 403,
-      "price_display": "$403",
+      "price": 602,
+      "price_display": "$602",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-01",
-      "price": 877,
-      "price_display": "$877",
+      "price": 1111,
+      "price_display": "$1111",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-02",
-      "price": 709,
-      "price_display": "$709",
+      "price": 719,
+      "price_display": "$719",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -856,155 +849,155 @@
     },
     {
       "return_date": "2027-04-04",
-      "price": 588,
-      "price_display": "$588",
+      "price": 598,
+      "price_display": "$598",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-05",
-      "price": 1157,
-      "price_display": "$1157",
+      "price": 1167,
+      "price_display": "$1167",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-06",
-      "price": 1326,
-      "price_display": "$1326",
+      "price": 1336,
+      "price_display": "$1336",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-07",
-      "price": 659,
-      "price_display": "$659",
+      "price": 669,
+      "price_display": "$669",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-08",
-      "price": 240,
-      "price_display": "$240",
+      "price": 250,
+      "price_display": "$250",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-09",
-      "price": 240,
-      "price_display": "$240",
+      "price": 250,
+      "price_display": "$250",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-10",
-      "price": 406,
-      "price_display": "$406",
+      "price": 416,
+      "price_display": "$416",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-11",
-      "price": 659,
-      "price_display": "$659",
+      "price": 669,
+      "price_display": "$669",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-12",
-      "price": 222,
-      "price_display": "$222",
+      "price": 401,
+      "price_display": "$401",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-13",
-      "price": 406,
-      "price_display": "$406",
+      "price": 416,
+      "price_display": "$416",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-14",
-      "price": 207,
-      "price_display": "$207",
+      "price": 217,
+      "price_display": "$217",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-15",
-      "price": 240,
-      "price_display": "$240",
+      "price": 250,
+      "price_display": "$250",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-16",
-      "price": 240,
-      "price_display": "$240",
+      "price": 250,
+      "price_display": "$250",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-17",
-      "price": 523,
-      "price_display": "$523",
+      "price": 548,
+      "price_display": "$548",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-18",
-      "price": 240,
-      "price_display": "$240",
+      "price": 386,
+      "price_display": "$386",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-19",
-      "price": 240,
-      "price_display": "$240",
+      "price": 250,
+      "price_display": "$250",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-20",
-      "price": 406,
-      "price_display": "$406",
+      "price": 416,
+      "price_display": "$416",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-21",
-      "price": 207,
-      "price_display": "$207",
+      "price": 217,
+      "price_display": "$217",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-22",
-      "price": 240,
-      "price_display": "$240",
+      "price": 250,
+      "price_display": "$250",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-23",
-      "price": 376,
-      "price_display": "$376",
+      "price": 386,
+      "price_display": "$386",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-24",
-      "price": 556,
-      "price_display": "$556",
+      "price": 631,
+      "price_display": "$631",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-25",
-      "price": 553,
-      "price_display": "$553",
+      "price": 563,
+      "price_display": "$563",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1024,29 +1017,29 @@
     },
     {
       "return_date": "2027-04-28",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-29",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-04-30",
-      "price": 921,
-      "price_display": "$921",
+      "price": 931,
+      "price_display": "$931",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-01",
-      "price": 638,
-      "price_display": "$638",
+      "price": 848,
+      "price_display": "$848",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1073,8 +1066,8 @@
     },
     {
       "return_date": "2027-05-05",
-      "price": 513,
-      "price_display": "$513",
+      "price": 523,
+      "price_display": "$523",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1087,22 +1080,22 @@
     },
     {
       "return_date": "2027-05-07",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-08",
-      "price": 498,
-      "price_display": "$498",
+      "price": 508,
+      "price_display": "$508",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-09",
-      "price": 487,
-      "price_display": "$487",
+      "price": 497,
+      "price_display": "$497",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1122,8 +1115,8 @@
     },
     {
       "return_date": "2027-05-12",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1136,22 +1129,22 @@
     },
     {
       "return_date": "2027-05-14",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-15",
-      "price": 487,
-      "price_display": "$487",
+      "price": 497,
+      "price_display": "$497",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-16",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1171,8 +1164,8 @@
     },
     {
       "return_date": "2027-05-19",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1185,22 +1178,22 @@
     },
     {
       "return_date": "2027-05-21",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-22",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-23",
-      "price": 487,
-      "price_display": "$487",
+      "price": 497,
+      "price_display": "$497",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1220,8 +1213,8 @@
     },
     {
       "return_date": "2027-05-26",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1234,22 +1227,22 @@
     },
     {
       "return_date": "2027-05-28",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-29",
-      "price": 498,
-      "price_display": "$498",
+      "price": 508,
+      "price_display": "$508",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-05-30",
-      "price": 487,
-      "price_display": "$487",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1269,8 +1262,8 @@
     },
     {
       "return_date": "2027-06-02",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1283,22 +1276,22 @@
     },
     {
       "return_date": "2027-06-04",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-05",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-06",
-      "price": 487,
-      "price_display": "$487",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1318,8 +1311,8 @@
     },
     {
       "return_date": "2027-06-09",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1332,22 +1325,22 @@
     },
     {
       "return_date": "2027-06-11",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-12",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-13",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1360,15 +1353,15 @@
     },
     {
       "return_date": "2027-06-15",
-      "price": 498,
-      "price_display": "$498",
+      "price": 508,
+      "price_display": "$508",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-16",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1381,22 +1374,22 @@
     },
     {
       "return_date": "2027-06-18",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-19",
-      "price": 395,
-      "price_display": "$395",
+      "price": 400,
+      "price_display": "$400",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-20",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1409,15 +1402,15 @@
     },
     {
       "return_date": "2027-06-22",
-      "price": 493,
-      "price_display": "$493",
+      "price": 508,
+      "price_display": "$508",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-23",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1430,22 +1423,22 @@
     },
     {
       "return_date": "2027-06-25",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-26",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-27",
-      "price": 395,
-      "price_display": "$395",
+      "price": 405,
+      "price_display": "$405",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1458,43 +1451,43 @@
     },
     {
       "return_date": "2027-06-29",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-06-30",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-01",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-02",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-03",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-04",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1507,43 +1500,43 @@
     },
     {
       "return_date": "2027-07-06",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-07",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-08",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-09",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-10",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-11",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1556,43 +1549,43 @@
     },
     {
       "return_date": "2027-07-13",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-14",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-15",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-16",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-17",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-18",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1605,43 +1598,43 @@
     },
     {
       "return_date": "2027-07-20",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-21",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-22",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-23",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-24",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-25",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1654,43 +1647,43 @@
     },
     {
       "return_date": "2027-07-27",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-28",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-29",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-30",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-07-31",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-01",
-      "price": 583,
-      "price_display": "$583",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1703,43 +1696,43 @@
     },
     {
       "return_date": "2027-08-03",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-04",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-05",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-06",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-07",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-08",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1752,43 +1745,43 @@
     },
     {
       "return_date": "2027-08-10",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-11",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-12",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-13",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-14",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-15",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1801,43 +1794,43 @@
     },
     {
       "return_date": "2027-08-17",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-18",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-19",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-20",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-21",
-      "price": 583,
-      "price_display": "$583",
+      "price": 731,
+      "price_display": "$731",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-22",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1850,43 +1843,43 @@
     },
     {
       "return_date": "2027-08-24",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-25",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-26",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-27",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-28",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-08-29",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1899,22 +1892,22 @@
     },
     {
       "return_date": "2027-08-31",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-09-01",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-09-02",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1927,15 +1920,15 @@
     },
     {
       "return_date": "2027-09-04",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-09-05",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1955,8 +1948,8 @@
     },
     {
       "return_date": "2027-09-08",
-      "price": 583,
-      "price_display": "$583",
+      "price": 593,
+      "price_display": "$593",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -1976,15 +1969,15 @@
     },
     {
       "return_date": "2027-09-11",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-09-12",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2004,8 +1997,8 @@
     },
     {
       "return_date": "2027-09-15",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2025,15 +2018,15 @@
     },
     {
       "return_date": "2027-09-18",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-09-19",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2053,8 +2046,8 @@
     },
     {
       "return_date": "2027-09-22",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2074,15 +2067,15 @@
     },
     {
       "return_date": "2027-09-25",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-09-26",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2102,8 +2095,8 @@
     },
     {
       "return_date": "2027-09-29",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2123,15 +2116,15 @@
     },
     {
       "return_date": "2027-10-02",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-03",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2151,8 +2144,8 @@
     },
     {
       "return_date": "2027-10-06",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2172,15 +2165,15 @@
     },
     {
       "return_date": "2027-10-09",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-10",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2200,8 +2193,8 @@
     },
     {
       "return_date": "2027-10-13",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2214,22 +2207,22 @@
     },
     {
       "return_date": "2027-10-15",
-      "price": 604,
-      "price_display": "$604",
+      "price": 614,
+      "price_display": "$614",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-16",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-17",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2249,8 +2242,8 @@
     },
     {
       "return_date": "2027-10-20",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2263,22 +2256,22 @@
     },
     {
       "return_date": "2027-10-22",
-      "price": 604,
-      "price_display": "$604",
+      "price": 614,
+      "price_display": "$614",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-23",
-      "price": 450,
-      "price_display": "$450",
+      "price": 460,
+      "price_display": "$460",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-24",
-      "price": 398,
-      "price_display": "$398",
+      "price": 408,
+      "price_display": "$408",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2298,8 +2291,8 @@
     },
     {
       "return_date": "2027-10-27",
-      "price": 398,
-      "price_display": "$398",
+      "price": 408,
+      "price_display": "$408",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
@@ -2312,51 +2305,51 @@
     },
     {
       "return_date": "2027-10-29",
-      "price": 508,
-      "price_display": "$508",
+      "price": 518,
+      "price_display": "$518",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-30",
-      "price": 398,
-      "price_display": "$398",
+      "price": 408,
+      "price_display": "$408",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-10-31",
-      "price": 398,
-      "price_display": "$398",
+      "price": 408,
+      "price_display": "$408",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-11-01",
-      "price": 398,
-      "price_display": "$398",
+      "price": 408,
+      "price_display": "$408",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-11-02",
-      "price": 398,
-      "price_display": "$398",
+      "price": 408,
+      "price_display": "$408",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-11-03",
-      "price": 398,
-      "price_display": "$398",
+      "price": 408,
+      "price_display": "$408",
       "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
       "return_date": "2027-11-04",
-      "price": null,
-      "price_display": null,
-      "status": "no_price_shown",
+      "price": 408,
+      "price_display": "$408",
+      "status": "price_shown",
       "source_url": "https://www.westjet.com/en-ca"
     },
     {
