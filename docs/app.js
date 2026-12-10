@@ -9,7 +9,14 @@ function departureMonths(now = new Date()) {
     const date = new Date(Date.UTC(Number(value('year')), Number(value('month')) - 1 + offset, 1));
     return {value: date.toISOString().slice(0, 7), label: date.toLocaleDateString('en-CA', {month: 'long', year: 'numeric', timeZone: 'UTC'})};
   });
-  return {today, months, defaultTo: String(Number(value('year')) + 1) + '-04'};
+  const preferredMonth = '2027-02';
+  const hasPreferredMonth = months.some(month => month.value === preferredMonth);
+  return {
+    today,
+    months,
+    defaultFrom: hasPreferredMonth ? preferredMonth : months[0].value,
+    defaultTo: hasPreferredMonth ? preferredMonth : String(Number(value('year')) + 1) + '-04'
+  };
 }
 function departureBounds(fromMonth, toMonth, today) {
   const [year, month] = toMonth.split('-').map(Number);
@@ -163,13 +170,13 @@ if (typeof document !== 'undefined') {
     selectedNights = null; selectedPrice = null;
     $('quickFilter').value='';
     $('length').value='4-7';
-    const {months, defaultTo} = departureMonths();
+    const {months, defaultFrom, defaultTo} = departureMonths();
     for (const id of ['from', 'to']) {
       $(id).replaceChildren(...months.map(month => {
         const option = document.createElement('option'); option.value = month.value; option.textContent = month.label; return option;
       }));
     }
-    $('from').value=months[0].value;$('to').value=defaultTo;
+    $('from').value=defaultFrom;$('to').value=defaultTo;
     $('budget').value='550';$('sort').value='date';filter();
   }
   $('quickFilter').addEventListener('input', () => {
