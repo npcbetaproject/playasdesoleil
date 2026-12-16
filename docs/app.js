@@ -23,7 +23,7 @@ function departureBounds(fromMonth, toMonth, today) {
   return {from: [fromMonth + '-01', today].sort().pop(), to: new Date(Date.UTC(year, month, 0)).toISOString().slice(0, 10)};
 }
 function quickFilterRange(preset, now = new Date()) {
-  const periods = {april: [4, 4], january: [1, 1], february: [2, 2], summer: [8, 8]};
+  const periods = {april: [4, 4], january: [1, 1], february: [2, 3], summer: [8, 8]};
   if (!Object.prototype.hasOwnProperty.call(periods, preset)) return null;
   const {today} = departureMonths(now);
   const [currentYear, currentMonth] = today.split('-').map(Number);
