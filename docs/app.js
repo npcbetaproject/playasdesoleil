@@ -15,7 +15,7 @@ function departureMonths(now = new Date()) {
     today,
     months,
     defaultFrom: hasPreferredMonth ? preferredMonth : months[0].value,
-    defaultTo: hasPreferredMonth ? preferredMonth : String(Number(value('year')) + 1) + '-04'
+    defaultTo: months.some(month => month.value === '2027-03') ? '2027-03' : String(Number(value('year')) + 1) + '-04'
   };
 }
 function departureBounds(fromMonth, toMonth, today) {
