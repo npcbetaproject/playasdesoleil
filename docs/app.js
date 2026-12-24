@@ -33,7 +33,7 @@ function quickFilterRange(preset, now = new Date()) {
   return {
     from: monthValue(year === currentYear ? Math.max(startMonth, currentMonth) : startMonth),
     to: monthValue(endMonth),
-    budget: '500'
+    budget: '1000'
   };
 }
 function findTrips(outbound, inbound, options) {
