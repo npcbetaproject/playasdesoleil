@@ -177,7 +177,7 @@ if (typeof document !== 'undefined') {
       }));
     }
     $('from').value=defaultFrom;$('to').value=defaultTo;
-    $('budget').value='550';$('sort').value='date';filter();
+    $('budget').value=$('budget').querySelector('option[selected]').value;$('sort').value='date';filter();
   }
   $('quickFilter').addEventListener('input', () => {
     const preset = quickFilterRange($('quickFilter').value);
